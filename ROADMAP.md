@@ -11,7 +11,7 @@ system built from scratch for x86_64.
 - [x] Repository, logo and documentation
 - [x] License draft (LumaGPUDriver Source License 1.0)
 - [ ] Final license review
-- [ ] LumaOS licensing exception for the driver
+- [x] LumaOS licensing exception for the driver (LumaOS `c7db8f1`)
 
 ---
 

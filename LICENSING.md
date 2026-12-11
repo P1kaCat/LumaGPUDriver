@@ -25,9 +25,9 @@ included in this repository.
 
 LumaOS is licensed under GPL-3.0-only. A driver under a more restrictive
 license cannot be combined with GPL-3.0-only code unless the LumaOS
-copyright holder grants an exception for it. That exception has to be
-documented in the LumaOS licensing notes before LumaGPUDriver is built
-into or linked with LumaOS.
+copyright holder grants an exception for it. LumaOS grants this
+exception in its [licensing notes](https://github.com/P1kaCat/LumaOS/blob/main/LICENSING.md)
+("Additional permission for LumaGPUDriver").
 
 ## Tools and services
 
