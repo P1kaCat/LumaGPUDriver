@@ -1,0 +1,6 @@
+# Build output
+build/
+
+# OS / IDE
+.DS_Store
+*.swp

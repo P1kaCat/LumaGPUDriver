@@ -1,0 +1,82 @@
+LumaGPUDriver Source License
+Version 1.0 (draft)
+
+Copyright (c) 2026 Kyllian / P1kaCat. All rights reserved except as stated
+below.
+
+1. Definitions
+
+"Software" means the source code, documentation and other files published
+in the official repository, https://github.com/P1kaCat/LumaGPUDriver, except
+Third-Party Components.
+
+"Official Repository" means the repository above.
+
+"Fork" means a copy of the Official Repository created with the fork
+function of GitHub and hosted on GitHub.
+
+"Third-Party Components" means files that carry a license notice from
+another copyright holder, including vendor driver code and firmware. They
+are listed in LICENSING.md.
+
+2. Permissions
+
+Subject to the conditions of this license, you may, free of charge:
+
+a. read and study the Software;
+b. build the Software and run it on your own systems;
+c. modify the Software for your own use;
+d. create a Fork and publish your modifications in that Fork;
+e. submit your modifications to the Official Repository, for example as a
+   pull request.
+
+3. Restrictions
+
+Except as allowed in section 2, you may not:
+
+a. publish, distribute, sell, rent or otherwise make available the Software
+   or any modified version of it, in source or compiled form, anywhere other
+   than in a Fork;
+b. publish compiled builds of a modified version, including in the releases
+   of a Fork;
+c. remove or change this license or the copyright notices.
+
+A Fork must keep this license unchanged and must state clearly that it is
+not the official LumaGPUDriver.
+
+4. Contributions
+
+By submitting a contribution to the Official Repository, you grant the
+copyright holder a perpetual, worldwide, non-exclusive, royalty-free,
+irrevocable license to use, modify, distribute and relicense your
+contribution under any terms. You confirm that you have the right to
+submit it.
+
+5. Third-Party Components
+
+Third-Party Components remain under their own licenses. This license does
+not restrict any right those licenses grant. Their notices must be kept.
+
+6. Termination
+
+Your rights under this license end automatically if you break its terms.
+They are restored if you stop the breach within 30 days of becoming aware
+of it, unless the copyright holder has notified you in writing that they
+are terminated.
+
+7. Disclaimer of warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NON-INFRINGEMENT. A graphics driver runs with full
+system privileges and may cause data loss, system crashes or hardware
+malfunction.
+
+8. Limitation of liability
+
+TO THE EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY
+CLAIM, DAMAGE OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+
+9. Governing law
+
+This license is governed by French law.
